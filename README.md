@@ -26,6 +26,10 @@ pip install onism
 onism demo        # invented example data, reads none of your files
 ```
 
+Watch a 24-second walkthrough of Onism 0.5.1 using example logs.
+
+[Local logs](https://raw.githubusercontent.com/nmayp/onism/main/docs/assets/local.mp4) · [Cloud sessions](https://raw.githubusercontent.com/nmayp/onism/main/docs/assets/cloud.mp4) · [Cloud and local together](https://raw.githubusercontent.com/nmayp/onism/main/docs/assets/both.mp4)
+
 ## Check your own usage, in two steps
 
 **1. Get the estimate.** It reads your logs offline and compares your work with public test scores:
