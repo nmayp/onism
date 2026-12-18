@@ -38,8 +38,6 @@ onism analyze --ask              # analyze them, asking how you pay
 onism analyze ./my-logs --ask    # or only a folder you choose
 ```
 
-![An Onism answer for local agent logs](https://raw.githubusercontent.com/nmayp/onism/main/docs/assets/local.png)
-
 **2. Measure it on your own requests before you change anything.** Public scores often do not carry over to one
 person's work ([limitations](https://github.com/nmayp/onism/blob/main/docs/reference/ADVISOR-LIMITATIONS.md)), so whenever
 the answer says to move work to a model you run yourself, it ends with the exact commands that test that model on a
