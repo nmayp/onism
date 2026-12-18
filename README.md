@@ -26,9 +26,7 @@ pip install onism
 onism demo        # invented example data, reads none of your files
 ```
 
-Watch a 24-second walkthrough of Onism 0.5.1 using example logs.
-
-[Local logs](https://raw.githubusercontent.com/nmayp/onism/main/docs/assets/local.mp4) · [Cloud sessions](https://raw.githubusercontent.com/nmayp/onism/main/docs/assets/cloud.mp4) · [Cloud and local together](https://raw.githubusercontent.com/nmayp/onism/main/docs/assets/both.mp4)
+[Watch the three walkthroughs](#video-walkthroughs) for local logs, cloud sessions or both.
 
 ## Check your own usage, in two steps
 
@@ -61,6 +59,22 @@ Useful options:
 - `--details` for the reasoning, `--next` for what would settle an uncertain answer.
 - `--out FOLDER` to save `report.md` and `report.json`. Keep them private: they show your usage and costs.
 - `--share` for a short result with no names, paths or figures, ending in a link that reports it to the project in one step.
+
+## Video walkthroughs
+
+Each walkthrough runs for 24 seconds and uses example logs in Onism 0.5.1. Select an animation to open the 1080p video.
+
+### Local logs
+
+[![Find local log folders and analyze a folder with Onism](https://raw.githubusercontent.com/nmayp/onism/992653a6a31923034ff345b7262b1ae7d5c67bb6/docs/assets/local.gif)](https://raw.githubusercontent.com/nmayp/onism/992653a6a31923034ff345b7262b1ae7d5c67bb6/docs/assets/local.mp4)
+
+### Cloud sessions
+
+[![Import cloud sessions into a ledger and analyze the results](https://raw.githubusercontent.com/nmayp/onism/992653a6a31923034ff345b7262b1ae7d5c67bb6/docs/assets/cloud.gif)](https://raw.githubusercontent.com/nmayp/onism/992653a6a31923034ff345b7262b1ae7d5c67bb6/docs/assets/cloud.mp4)
+
+### Cloud and local together
+
+[![Analyze cloud and local sessions together in one report](https://raw.githubusercontent.com/nmayp/onism/992653a6a31923034ff345b7262b1ae7d5c67bb6/docs/assets/both.gif)](https://raw.githubusercontent.com/nmayp/onism/992653a6a31923034ff345b7262b1ae7d5c67bb6/docs/assets/both.mp4)
 
 ## More
 
