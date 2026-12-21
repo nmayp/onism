@@ -1,6 +1,6 @@
 {
   "citation": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks",
-  "date": "2026-12-17",
+  "date": "2026-12-21",
   "demo": [
     {
       "covered": 6.525,
@@ -22,7 +22,7 @@
     }
   ],
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "models": 129,
+  "models": 130,
   "names": {
     "google/gemma-3-27b-it": "Gemma 3 27B",
     "meta-llama/llama-3.1-8b-instruct": "Llama 3.1 8B",
@@ -418,9 +418,9 @@
       "skipped": 5
     }
   ],
-  "scores": 894,
-  "sha256": "543b79b3ccf25d214f404e8564f1731be60682175a08c952f154c41fa0b1c441",
-  "snapshot": "benchmarks-2026-12-17.json",
+  "scores": 898,
+  "sha256": "c8906c9543e5e4b5912e16258b1c8cb45bf436b76732d4801163eefeee5d15b0",
+  "snapshot": "benchmarks-2026-12-21.json",
   "source": "https://epoch.ai/benchmarks",
   "version": "0.6.0"
 }

@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "kind": "public_benchmark_table",
- "version": "2026-12-17",
- "retrieved": "2026-12-17",
+ "version": "2026-12-21",
+ "retrieved": "2026-12-21",
  "catalog": {
-  "file": "catalog-2026-12-14.json",
-  "sha256": "417b6c270ed16d3f021cab964be451375218915bf291b20d58dc60707afbdba6",
-  "retrieved": "2026-12-14"
+  "file": "catalog-2026-12-21.json",
+  "sha256": "4c44857a071dc333bc2b018350c89a9650bf3a202a2160e1c8a62bef8ede54b5",
+  "retrieved": "2026-12-21"
  },
  "sources": {
   "epoch": {
@@ -17,8 +17,8 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "citation": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks",
    "note": "Includes results Epoch ran itself and third-party results it compiled; each file's own Source column says which.",
-   "retrieved": "2026-12-17",
-   "sha256": "341ba43ce41abb18e72c9c083c8f177817192cb7b50a0b2aa4abecd6e53ec28d"
+   "retrieved": "2026-12-21",
+   "sha256": "57220cd0eed52f3bdfe363ac6159ea8e8b52d901f6f171e9aa3c697ea9fc47c0"
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -28,7 +28,7 @@
    "license_url": "https://github.com/vectara/hallucination-leaderboard/blob/main/LICENSE",
    "citation": "Vectara hallucination leaderboard (HHEM), README table, last updated 2026-11-30",
    "note": "Factual consistency of short document summaries as scored by Vectara's evaluation model.",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-21",
    "sha256": "a8e05667e2619bca8eaccf6107c5fd71a06c9188757957d648985ad7c8d9d86f"
   },
   "bfcl": {
@@ -39,7 +39,7 @@
    "license_url": "https://github.com/ShishirPatil/gorilla/blob/main/LICENSE",
    "citation": "Patil et al., Berkeley Function Calling Leaderboard, gorilla.cs.berkeley.edu, overall results table",
    "note": "The leaderboard table is published from the Apache-2.0 gorilla repository; the leaderboard page states no separate data license.",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-21",
    "sha256": "ede5081a24bc5ac7f9b3b09a52af6bcfcd35aa0f1709239fed979db77a8159a6"
   },
   "tau": {
@@ -50,8 +50,8 @@
    "license_url": "https://github.com/sierra-research/tau2-bench/blob/main/LICENSE",
    "citation": "Sierra Research, tau-bench leaderboard, taubench.com, submission files",
    "note": "Submission files are published from the MIT-licensed tau2-bench repository; 1.x legacy and voice submissions are not used.",
-   "retrieved": "2026-12-17",
-   "sha256": "6c52d198acf38d12ec4691b562c014eb281139e84662620c7a0816efc1c7fed3",
+   "retrieved": "2026-12-21",
+   "sha256": "b7df85d75705e2b99b40fb57933aeea427470a999b91256b37b71d0d7c3448d6",
    "file_count": 31
   },
   "helm": {
@@ -62,7 +62,7 @@
    "license_url": "https://github.com/stanford-crfm/helm/blob/main/LICENSE",
    "citation": "Liang et al., Holistic Evaluation of Language Models, crfm.stanford.edu/helm; capabilities v1.15.0, lite v1.13.0, long-context v1.0.0, finance v1.0.0",
    "note": "Results are published from the Apache-2.0 HELM project; the public results bucket states no separate data license.",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-21",
    "sha256": "e51e9f3ad38089501b6aad0b22d9bcad1e05b4efca40a99c45122e21f6c197d0",
    "file_count": 8
   },
@@ -74,7 +74,7 @@
    "license_url": "https://github.com/NVIDIA/RULER/blob/main/LICENSE",
    "citation": "Hsieh et al., RULER: What's the Real Context Size of Your Long-Context Language Models?, README results table",
    "note": "Average accuracy over the context lengths each model was run at; some rows are reported by other groups.",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-21",
    "sha256": "f3aae5bbd58fcd7de32aab099c455dd2bbc1da23a2efee9db3071eb9fbf894a3"
   },
   "papers": {
@@ -84,7 +84,7 @@
    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "citation": "CompAct-Bench: working-context compaction in long-horizon agent tasks (https://arxiv.org/abs/2611.25673): Table 2, Overall post-compaction Avg@3 accuracy at 10% retention, 200 instances; Compact-Bench: what context compaction costs long-horizon coding agents (https://arxiv.org/abs/2610.31710): Table 2, stable Task Preservation damage among 22 validated repairs (one fixed production prompt, Kimi-K3 continuation); stored as preserved/22; Maximising Transparency in Context Compaction (https://arxiv.org/abs/2610.20116, CC BY-NC-SA 4.0): Table 4, pass rate of 27 real-session commitment probes x 3 repetitions with Pi's default model-written summary (pi-default), and Table 5, planted-fact recall after three compactions with pi-default (the frontier row is the paper's exploratory update); each model writes its own summary and answers from it",
    "note": "Top three (68.5, 65.5, 62.0), range 46.0 to 68.5 and mean 56.7 match the paper's text; Counts as printed in Table 2; pi-default columns: Qwen3.8-27B 64.2 and 75.3, GPT-6 Luna 30.9 and 55.0, Gemma 4 31B 35.8 and 51.5, GPT-6.1 Sol 74.1 and 75.6, as printed",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-21",
    "sha256": "2f44019ff35aba1482ad86647ea6085ce3a386a52aae340da094a007e8cbc048"
   }
  },
@@ -651,11 +651,11 @@
     "unmatched_names_with_banned_word": 16
    },
    "otis_mock_aime": {
-    "rows": 335,
-    "matched_rows": 143,
-    "matched_models": 95,
+    "rows": 338,
+    "matched_rows": 144,
+    "matched_models": 96,
     "rejected_by_release_date": 3,
-    "unmatched_names": 189,
+    "unmatched_names": 191,
     "unmatched_names_with_banned_word": 34
    },
    "livebench_math": {
@@ -675,11 +675,11 @@
     "unmatched_names_with_banned_word": 2
    },
    "gpqa_diamond": {
-    "rows": 357,
-    "matched_rows": 140,
-    "matched_models": 93,
+    "rows": 360,
+    "matched_rows": 141,
+    "matched_models": 94,
     "rejected_by_release_date": 3,
-    "unmatched_names": 214,
+    "unmatched_names": 216,
     "unmatched_names_with_banned_word": 36
    },
    "mmlu": {
@@ -691,11 +691,11 @@
     "unmatched_names_with_banned_word": 11
    },
    "simpleqa_verified": {
-    "rows": 119,
-    "matched_rows": 70,
-    "matched_models": 67,
+    "rows": 122,
+    "matched_rows": 71,
+    "matched_models": 68,
     "rejected_by_release_date": 0,
-    "unmatched_names": 49,
+    "unmatched_names": 51,
     "unmatched_names_with_banned_word": 5
    },
    "livebench_reasoning": {
@@ -723,11 +723,11 @@
     "unmatched_names_with_banned_word": 3
    },
    "apex_agents": {
-    "rows": 73,
-    "matched_rows": 64,
-    "matched_models": 59,
+    "rows": 75,
+    "matched_rows": 65,
+    "matched_models": 60,
     "rejected_by_release_date": 0,
-    "unmatched_names": 9,
+    "unmatched_names": 10,
     "unmatched_names_with_banned_word": 0
    },
    "deepswe": {
@@ -755,12 +755,12 @@
     "unmatched_names_with_banned_word": 0
    },
    "gso": {
-    "rows": 42,
+    "rows": 40,
     "matched_rows": 16,
     "matched_models": 13,
     "rejected_by_release_date": 0,
-    "unmatched_names": 26,
-    "unmatched_names_with_banned_word": 11
+    "unmatched_names": 24,
+    "unmatched_names_with_banned_word": 9
    },
    "osworld2": {
     "rows": 16,
@@ -931,8 +931,8 @@
     "unmatched_names_with_banned_word": 0
    }
   },
-  "stored_rows": 894,
-  "models_with_scores": 129
+  "stored_rows": 898,
+  "models_with_scores": 130
  },
  "transfer_gate": {
   "source": "bench/advisor_bench/transfer-v1.json",
@@ -998,8 +998,8 @@
   },
   "math": {
    "usable_pairs": 55,
-   "ambiguous_pairs": 1807,
-   "models_with_score": 83,
+   "ambiguous_pairs": 1833,
+   "models_with_score": 84,
    "models_with_usable_pair": 11,
    "labels": [
     "math"
@@ -1007,8 +1007,8 @@
   },
   "agentic": {
    "usable_pairs": 127,
-   "ambiguous_pairs": 350,
-   "models_with_score": 70,
+   "ambiguous_pairs": 352,
+   "models_with_score": 71,
    "models_with_usable_pair": 23,
    "labels": [
     "agent"
@@ -1024,10 +1024,10 @@
    ]
   },
   "knowledge": {
-   "usable_pairs": 815,
-   "ambiguous_pairs": 1790,
-   "models_with_score": 85,
-   "models_with_usable_pair": 48,
+   "usable_pairs": 855,
+   "ambiguous_pairs": 1816,
+   "models_with_score": 86,
+   "models_with_usable_pair": 49,
    "labels": [
     "question",
     "explanation",
@@ -1104,9 +1104,9 @@
    ]
   },
   "_all": {
-   "models": 129,
-   "pairs": 8256,
-   "models_with_usable_pair": 103
+   "models": 130,
+   "pairs": 8385,
+   "models_with_usable_pair": 104
   }
  },
  "scores": [
@@ -1182,6 +1182,7 @@
   {"b":"apex_agents","m":"z-ai/glm-5.2","r":"glm-5.2_unknown","s":"unknown","v":0.452},
   {"b":"apex_agents","m":"z-ai/glm-5.3","r":"glm-5.3_unknown","s":"unknown","v":0.566},
   {"b":"apex_agents","m":"z-ai/glm-5.3-flash","r":"glm-5.3-flash_unknown","s":"unknown","v":0.528},
+  {"b":"apex_agents","m":"z-ai/glm-5.4","r":"glm-5.4_unknown","s":"unknown","v":0.62},
   {"b":"banking77_helm","m":"openai/gpt-4o-2024-05-13","p":"HELM finance release","r":"openai_gpt-4o-2024-05-13","v":0.785},
   {"b":"banking77_helm","m":"openai/gpt-4o-mini-2024-07-18","p":"HELM finance release","r":"openai_gpt-4o-mini-2024-07-18","v":0.701},
   {"b":"bfcl_overall","m":"deepseek/deepseek-v3.2-exp","p":"function-calling mode","r":"DeepSeek-V3.2-Exp (FC)","v":0.5412},
@@ -1452,6 +1453,7 @@
   {"b":"gpqa_diamond","m":"meta-llama/llama-3.1-70b-instruct","r":"Llama-3.1-70B-Instruct","v":0.441919},
   {"b":"gpqa_diamond","m":"meta-llama/llama-3.1-8b-instruct","r":"Llama-3.1-8B-Instruct","v":0.269571},
   {"b":"gpqa_diamond","m":"meta-llama/llama-3.3-70b-instruct","r":"Llama-3.3-70B-Instruct","v":0.474432},
+  {"b":"gpqa_diamond","m":"meta/muse-ember-1.1","r":"muse-ember-1.1_max","s":"max","v":0.92298},
   {"b":"gpqa_diamond","m":"microsoft/phi-4","r":"phi-4","v":0.560606},
   {"b":"gpqa_diamond","m":"minimax/minimax-m3","r":"MiniMax-M3","v":0.909091},
   {"b":"gpqa_diamond","m":"minimax/minimax-m3","r":"MiniMax-M3_none","s":"none","v":0.813131},
@@ -1692,6 +1694,7 @@
   {"b":"otis_mock_aime","m":"meta-llama/llama-3.1-70b-instruct","r":"Llama-3.1-70B-Instruct","v":0.036111},
   {"b":"otis_mock_aime","m":"meta-llama/llama-3.1-8b-instruct","r":"Llama-3.1-8B-Instruct","v":0.016667},
   {"b":"otis_mock_aime","m":"meta-llama/llama-3.3-70b-instruct","r":"Llama-3.3-70B-Instruct","v":0.051389},
+  {"b":"otis_mock_aime","m":"meta/muse-ember-1.1","r":"muse-ember-1.1_max","s":"max","v":0.997222},
   {"b":"otis_mock_aime","m":"meta/muse-spark-1.3","r":"muse-spark-1.3_xhigh","s":"xhigh","v":0.991667},
   {"b":"otis_mock_aime","m":"microsoft/phi-4","r":"phi-4","v":0.1375},
   {"b":"otis_mock_aime","m":"minimax/minimax-m3","r":"MiniMax-M3","v":0.711111},
@@ -1816,6 +1819,7 @@
   {"b":"simpleqa_verified","m":"google/gemini-4-carbon","r":"gemini-4-carbon_high","s":"high","v":0.777},
   {"b":"simpleqa_verified","m":"google/gemini-4-hydrogen","r":"gemini-4-hydrogen_xhigh","s":"xhigh","v":0.709},
   {"b":"simpleqa_verified","m":"google/gemini-4-neon","r":"gemini-4-neon_xhigh","s":"xhigh","v":0.752},
+  {"b":"simpleqa_verified","m":"meta/muse-ember-1.1","r":"muse-ember-1.1_max","s":"max","v":0.296},
   {"b":"simpleqa_verified","m":"meta/muse-spark-1.1","r":"muse-spark-1.1","v":0.577889},
   {"b":"simpleqa_verified","m":"meta/muse-spark-1.2","r":"muse-spark-1.2_xhigh","s":"xhigh","v":0.603015},
   {"b":"simpleqa_verified","m":"mistralai/mistral-large-4-0","r":"mistral-large-4-0_high","s":"high","v":0.2},
