@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "kind": "public_benchmark_table",
- "version": "2026-12-17",
- "retrieved": "2026-12-17",
+ "version": "2026-12-28",
+ "retrieved": "2026-12-28",
  "catalog": {
-  "file": "catalog-2026-12-14.json",
-  "sha256": "417b6c270ed16d3f021cab964be451375218915bf291b20d58dc60707afbdba6",
-  "retrieved": "2026-12-14"
+  "file": "catalog-2026-12-28.json",
+  "sha256": "90332922df5ff81eb27455840b2ba9cd4f9e5011d34fd60469af1eee605890e0",
+  "retrieved": "2026-12-28"
  },
  "sources": {
   "epoch": {
@@ -17,8 +17,8 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "citation": "Epoch AI, 'Capabilities & benchmarking'. Published online at epoch.ai. Retrieved from https://epoch.ai/benchmarks",
    "note": "Includes results Epoch ran itself and third-party results it compiled; each file's own Source column says which.",
-   "retrieved": "2026-12-17",
-   "sha256": "341ba43ce41abb18e72c9c083c8f177817192cb7b50a0b2aa4abecd6e53ec28d"
+   "retrieved": "2026-12-28",
+   "sha256": "645390f45edd046a003c94a943e990c369dd744f8427be51a2fb2b48affb4c5e"
   },
   "vectara": {
    "name": "Vectara hallucination leaderboard",
@@ -28,7 +28,7 @@
    "license_url": "https://github.com/vectara/hallucination-leaderboard/blob/main/LICENSE",
    "citation": "Vectara hallucination leaderboard (HHEM), README table, last updated 2026-11-30",
    "note": "Factual consistency of short document summaries as scored by Vectara's evaluation model.",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-28",
    "sha256": "a8e05667e2619bca8eaccf6107c5fd71a06c9188757957d648985ad7c8d9d86f"
   },
   "bfcl": {
@@ -39,7 +39,7 @@
    "license_url": "https://github.com/ShishirPatil/gorilla/blob/main/LICENSE",
    "citation": "Patil et al., Berkeley Function Calling Leaderboard, gorilla.cs.berkeley.edu, overall results table",
    "note": "The leaderboard table is published from the Apache-2.0 gorilla repository; the leaderboard page states no separate data license.",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-28",
    "sha256": "ede5081a24bc5ac7f9b3b09a52af6bcfcd35aa0f1709239fed979db77a8159a6"
   },
   "tau": {
@@ -50,8 +50,8 @@
    "license_url": "https://github.com/sierra-research/tau2-bench/blob/main/LICENSE",
    "citation": "Sierra Research, tau-bench leaderboard, taubench.com, submission files",
    "note": "Submission files are published from the MIT-licensed tau2-bench repository; 1.x legacy and voice submissions are not used.",
-   "retrieved": "2026-12-17",
-   "sha256": "6c52d198acf38d12ec4691b562c014eb281139e84662620c7a0816efc1c7fed3",
+   "retrieved": "2026-12-28",
+   "sha256": "b7df85d75705e2b99b40fb57933aeea427470a999b91256b37b71d0d7c3448d6",
    "file_count": 31
   },
   "helm": {
@@ -62,7 +62,7 @@
    "license_url": "https://github.com/stanford-crfm/helm/blob/main/LICENSE",
    "citation": "Liang et al., Holistic Evaluation of Language Models, crfm.stanford.edu/helm; capabilities v1.15.0, lite v1.13.0, long-context v1.0.0, finance v1.0.0",
    "note": "Results are published from the Apache-2.0 HELM project; the public results bucket states no separate data license.",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-28",
    "sha256": "e51e9f3ad38089501b6aad0b22d9bcad1e05b4efca40a99c45122e21f6c197d0",
    "file_count": 8
   },
@@ -74,7 +74,7 @@
    "license_url": "https://github.com/NVIDIA/RULER/blob/main/LICENSE",
    "citation": "Hsieh et al., RULER: What's the Real Context Size of Your Long-Context Language Models?, README results table",
    "note": "Average accuracy over the context lengths each model was run at; some rows are reported by other groups.",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-28",
    "sha256": "f3aae5bbd58fcd7de32aab099c455dd2bbc1da23a2efee9db3071eb9fbf894a3"
   },
   "papers": {
@@ -84,7 +84,7 @@
    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
    "citation": "CompAct-Bench: working-context compaction in long-horizon agent tasks (https://arxiv.org/abs/2611.25673): Table 2, Overall post-compaction Avg@3 accuracy at 10% retention, 200 instances; Compact-Bench: what context compaction costs long-horizon coding agents (https://arxiv.org/abs/2610.31710): Table 2, stable Task Preservation damage among 22 validated repairs (one fixed production prompt, Kimi-K3 continuation); stored as preserved/22; Maximising Transparency in Context Compaction (https://arxiv.org/abs/2610.20116, CC BY-NC-SA 4.0): Table 4, pass rate of 27 real-session commitment probes x 3 repetitions with Pi's default model-written summary (pi-default), and Table 5, planted-fact recall after three compactions with pi-default (the frontier row is the paper's exploratory update); each model writes its own summary and answers from it",
    "note": "Top three (68.5, 65.5, 62.0), range 46.0 to 68.5 and mean 56.7 match the paper's text; Counts as printed in Table 2; pi-default columns: Qwen3.8-27B 64.2 and 75.3, GPT-6 Luna 30.9 and 55.0, Gemma 4 31B 35.8 and 51.5, GPT-6.1 Sol 74.1 and 75.6, as printed",
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-28",
    "sha256": "2f44019ff35aba1482ad86647ea6085ce3a386a52aae340da094a007e8cbc048"
   }
  },
@@ -627,11 +627,11 @@
     "unmatched_names_with_banned_word": 5
    },
    "aider_polyglot": {
-    "rows": 72,
+    "rows": 70,
     "matched_rows": 8,
     "matched_models": 8,
-    "rejected_by_release_date": 1,
-    "unmatched_names": 62,
+    "rejected_by_release_date": 0,
+    "unmatched_names": 61,
     "unmatched_names_with_banned_word": 8
    },
    "livebench_coding": {
@@ -651,11 +651,11 @@
     "unmatched_names_with_banned_word": 16
    },
    "otis_mock_aime": {
-    "rows": 335,
-    "matched_rows": 143,
-    "matched_models": 95,
+    "rows": 343,
+    "matched_rows": 146,
+    "matched_models": 98,
     "rejected_by_release_date": 3,
-    "unmatched_names": 189,
+    "unmatched_names": 194,
     "unmatched_names_with_banned_word": 34
    },
    "livebench_math": {
@@ -675,11 +675,11 @@
     "unmatched_names_with_banned_word": 2
    },
    "gpqa_diamond": {
-    "rows": 357,
-    "matched_rows": 140,
-    "matched_models": 93,
+    "rows": 363,
+    "matched_rows": 141,
+    "matched_models": 94,
     "rejected_by_release_date": 3,
-    "unmatched_names": 214,
+    "unmatched_names": 219,
     "unmatched_names_with_banned_word": 36
    },
    "mmlu": {
@@ -691,11 +691,11 @@
     "unmatched_names_with_banned_word": 11
    },
    "simpleqa_verified": {
-    "rows": 119,
-    "matched_rows": 70,
-    "matched_models": 67,
+    "rows": 127,
+    "matched_rows": 73,
+    "matched_models": 70,
     "rejected_by_release_date": 0,
-    "unmatched_names": 49,
+    "unmatched_names": 54,
     "unmatched_names_with_banned_word": 5
    },
    "livebench_reasoning": {
@@ -707,12 +707,12 @@
     "unmatched_names_with_banned_word": 4
    },
    "terminal_bench": {
-    "rows": 201,
-    "matched_rows": 69,
+    "rows": 139,
+    "matched_rows": 57,
     "matched_models": 21,
     "rejected_by_release_date": 0,
-    "unmatched_names": 33,
-    "unmatched_names_with_banned_word": 8
+    "unmatched_names": 23,
+    "unmatched_names_with_banned_word": 4
    },
    "the_agent_company": {
     "rows": 16,
@@ -723,11 +723,11 @@
     "unmatched_names_with_banned_word": 3
    },
    "apex_agents": {
-    "rows": 73,
-    "matched_rows": 64,
-    "matched_models": 59,
+    "rows": 75,
+    "matched_rows": 65,
+    "matched_models": 60,
     "rejected_by_release_date": 0,
-    "unmatched_names": 9,
+    "unmatched_names": 10,
     "unmatched_names_with_banned_word": 0
    },
    "deepswe": {
@@ -747,20 +747,20 @@
     "unmatched_names_with_banned_word": 0
    },
    "cursorbench": {
-    "rows": 58,
-    "matched_rows": 58,
-    "matched_models": 13,
+    "rows": 69,
+    "matched_rows": 68,
+    "matched_models": 15,
     "rejected_by_release_date": 0,
-    "unmatched_names": 0,
+    "unmatched_names": 1,
     "unmatched_names_with_banned_word": 0
    },
    "gso": {
-    "rows": 42,
-    "matched_rows": 16,
+    "rows": 34,
+    "matched_rows": 14,
     "matched_models": 13,
     "rejected_by_release_date": 0,
-    "unmatched_names": 26,
-    "unmatched_names_with_banned_word": 11
+    "unmatched_names": 20,
+    "unmatched_names_with_banned_word": 6
    },
    "osworld2": {
     "rows": 16,
@@ -796,10 +796,10 @@
    },
    "vectara_consistency": {
     "rows": 120,
-    "matched_rows": 47,
-    "matched_models": 47,
+    "matched_rows": 45,
+    "matched_models": 45,
     "rejected_by_release_date": 0,
-    "unmatched_names": 73,
+    "unmatched_names": 75,
     "unmatched_names_with_banned_word": 6
    },
    "bfcl_overall": {
@@ -931,8 +931,8 @@
     "unmatched_names_with_banned_word": 0
    }
   },
-  "stored_rows": 894,
-  "models_with_scores": 129
+  "stored_rows": 896,
+  "models_with_scores": 130
  },
  "transfer_gate": {
   "source": "bench/advisor_bench/transfer-v1.json",
@@ -998,8 +998,8 @@
   },
   "math": {
    "usable_pairs": 55,
-   "ambiguous_pairs": 1807,
-   "models_with_score": 83,
+   "ambiguous_pairs": 1833,
+   "models_with_score": 84,
    "models_with_usable_pair": 11,
    "labels": [
     "math"
@@ -1007,8 +1007,8 @@
   },
   "agentic": {
    "usable_pairs": 127,
-   "ambiguous_pairs": 350,
-   "models_with_score": 70,
+   "ambiguous_pairs": 346,
+   "models_with_score": 71,
    "models_with_usable_pair": 23,
    "labels": [
     "agent"
@@ -1024,10 +1024,10 @@
    ]
   },
   "knowledge": {
-   "usable_pairs": 815,
-   "ambiguous_pairs": 1790,
-   "models_with_score": 85,
-   "models_with_usable_pair": 48,
+   "usable_pairs": 855,
+   "ambiguous_pairs": 1816,
+   "models_with_score": 86,
+   "models_with_usable_pair": 49,
    "labels": [
     "question",
     "explanation",
@@ -1095,18 +1095,18 @@
    "labels": []
   },
   "summarization": {
-   "usable_pairs": 903,
+   "usable_pairs": 820,
    "ambiguous_pairs": 0,
-   "models_with_score": 43,
-   "models_with_usable_pair": 43,
+   "models_with_score": 41,
+   "models_with_usable_pair": 41,
    "labels": [
     "summarization"
    ]
   },
   "_all": {
-   "models": 129,
-   "pairs": 8256,
-   "models_with_usable_pair": 103
+   "models": 130,
+   "pairs": 8385,
+   "models_with_usable_pair": 102
   }
  },
  "scores": [
@@ -1182,6 +1182,7 @@
   {"b":"apex_agents","m":"z-ai/glm-5.2","r":"glm-5.2_unknown","s":"unknown","v":0.452},
   {"b":"apex_agents","m":"z-ai/glm-5.3","r":"glm-5.3_unknown","s":"unknown","v":0.566},
   {"b":"apex_agents","m":"z-ai/glm-5.3-flash","r":"glm-5.3-flash_unknown","s":"unknown","v":0.528},
+  {"b":"apex_agents","m":"z-ai/glm-5.4","r":"glm-5.4_unknown","s":"unknown","v":0.62},
   {"b":"banking77_helm","m":"openai/gpt-4o-2024-05-13","p":"HELM finance release","r":"openai_gpt-4o-2024-05-13","v":0.785},
   {"b":"banking77_helm","m":"openai/gpt-4o-mini-2024-07-18","p":"HELM finance release","r":"openai_gpt-4o-mini-2024-07-18","v":0.701},
   {"b":"bfcl_overall","m":"deepseek/deepseek-v3.2-exp","p":"function-calling mode","r":"DeepSeek-V3.2-Exp (FC)","v":0.5412},
@@ -1229,6 +1230,11 @@
   {"b":"cursorbench","m":"catalog#38feef90553993ef","r":"h-e79be84e","s":"max","v":0.613},
   {"b":"cursorbench","m":"catalog#38feef90553993ef","r":"h-5be391be","s":"medium","v":0.542},
   {"b":"cursorbench","m":"catalog#38feef90553993ef","r":"h-f7472bf5","s":"xhigh","v":0.588},
+  {"b":"cursorbench","m":"catalog#5f7ed1f79f6beb7e","r":"h-c69bfa2a","s":"high","v":0.537},
+  {"b":"cursorbench","m":"catalog#5f7ed1f79f6beb7e","r":"h-33efd115","s":"low","v":0.485},
+  {"b":"cursorbench","m":"catalog#5f7ed1f79f6beb7e","r":"h-56a7888f","s":"max","v":0.589},
+  {"b":"cursorbench","m":"catalog#5f7ed1f79f6beb7e","r":"h-75dd6742","s":"medium","v":0.511},
+  {"b":"cursorbench","m":"catalog#5f7ed1f79f6beb7e","r":"h-97ed6449","s":"xhigh","v":0.57},
   {"b":"cursorbench","m":"catalog#cfe0652e9d685783","r":"h-d5b4769a","s":"high","v":0.545},
   {"b":"cursorbench","m":"catalog#cfe0652e9d685783","r":"h-4e5f888b","s":"low","v":0.427},
   {"b":"cursorbench","m":"catalog#cfe0652e9d685783","r":"h-fa234e59","s":"max","v":0.581},
@@ -1239,6 +1245,11 @@
   {"b":"cursorbench","m":"catalog#d123610543e5f5ed","r":"h-82cc144a","s":"max","v":0.544},
   {"b":"cursorbench","m":"catalog#d123610543e5f5ed","r":"h-fe720b0d","s":"medium","v":0.343},
   {"b":"cursorbench","m":"catalog#d123610543e5f5ed","r":"h-9b7e4dec","s":"xhigh","v":0.499},
+  {"b":"cursorbench","m":"catalog#ea53bc4bc380a205","r":"h-42a13763","s":"high","v":0.61},
+  {"b":"cursorbench","m":"catalog#ea53bc4bc380a205","r":"h-b2aa8ae1","s":"low","v":0.589},
+  {"b":"cursorbench","m":"catalog#ea53bc4bc380a205","r":"h-0f546e9f","s":"max","v":0.639},
+  {"b":"cursorbench","m":"catalog#ea53bc4bc380a205","r":"h-8dbbb81e","s":"medium","v":0.586},
+  {"b":"cursorbench","m":"catalog#ea53bc4bc380a205","r":"h-2b4c5eed","s":"xhigh","v":0.609},
   {"b":"cursorbench","m":"google/gemini-4-argon","r":"gemini-4-argon_high","s":"high","v":0.565},
   {"b":"cursorbench","m":"google/gemini-4-argon","r":"gemini-4-argon_low","s":"low","v":0.479},
   {"b":"cursorbench","m":"google/gemini-4-argon","r":"gemini-4-argon_medium","s":"medium","v":0.558},
@@ -1443,6 +1454,7 @@
   {"b":"gpqa_diamond","m":"google/gemini-4-carbon","r":"gemini-4-carbon_high","s":"high","v":0.965278},
   {"b":"gpqa_diamond","m":"google/gemini-4-hydrogen","r":"gemini-4-hydrogen_xhigh","s":"xhigh","v":0.967803},
   {"b":"gpqa_diamond","m":"google/gemini-4-neon","r":"gemini-4-neon_xhigh","s":"xhigh","v":0.962753},
+  {"b":"gpqa_diamond","m":"google/gemini-helium","r":"gemini-helium_xhigh","s":"xhigh","v":0.936237},
   {"b":"gpqa_diamond","m":"google/gemma-2-27b-it","r":"gemma-2-27b-it","v":0.364899},
   {"b":"gpqa_diamond","m":"google/gemma-3-12b-it","r":"gemma-3-12b-it","v":0.394571},
   {"b":"gpqa_diamond","m":"google/gemma-3-27b-it","r":"gemma-3-27b-it","v":0.477273},
@@ -1452,6 +1464,7 @@
   {"b":"gpqa_diamond","m":"meta-llama/llama-3.1-70b-instruct","r":"Llama-3.1-70B-Instruct","v":0.441919},
   {"b":"gpqa_diamond","m":"meta-llama/llama-3.1-8b-instruct","r":"Llama-3.1-8B-Instruct","v":0.269571},
   {"b":"gpqa_diamond","m":"meta-llama/llama-3.3-70b-instruct","r":"Llama-3.3-70B-Instruct","v":0.474432},
+  {"b":"gpqa_diamond","m":"meta/muse-ember-1.1","r":"muse-ember-1.1_max","s":"max","v":0.92298},
   {"b":"gpqa_diamond","m":"microsoft/phi-4","r":"phi-4","v":0.560606},
   {"b":"gpqa_diamond","m":"minimax/minimax-m3","r":"MiniMax-M3","v":0.909091},
   {"b":"gpqa_diamond","m":"minimax/minimax-m3","r":"MiniMax-M3_none","s":"none","v":0.813131},
@@ -1517,7 +1530,6 @@
   {"b":"gpqa_diamond","m":"qwen/qwen4-max","r":"qwen4-max_xhigh","s":"xhigh","v":0.940025},
   {"b":"gpqa_diamond","m":"thinkingmachines/inkling","r":"Inkling_xhigh","s":"xhigh","v":0.882576},
   {"b":"gpqa_diamond","m":"thinkingmachines/inkling-2-mini","r":"inkling-2-mini_xhigh","s":"xhigh","v":0.869318},
-  {"b":"gpqa_diamond","m":"thinkingmachines/inkling-small","r":"inkling-small_xhigh","s":"xhigh","v":0.885101},
   {"b":"gpqa_diamond","m":"x-ai/grok-4.3","r":"grok-4.3_high","s":"high","v":0.888258},
   {"b":"gpqa_diamond","m":"x-ai/grok-4.5","r":"grok-4.5_high","s":"high","v":0.934343},
   {"b":"gpqa_diamond","m":"x-ai/grok-4.6","r":"grok-4.6_high","s":"high","v":0.940025},
@@ -1535,9 +1547,7 @@
   {"b":"gsm8k","m":"meta-llama/llama-3.1-8b-instruct","p":"8","r":"Llama-3.1-8B-Instruct","v":0.824},
   {"b":"gsm8k","m":"openai/gpt-4o-mini-2024-07-18","p":"8","r":"gpt-4o-mini-2024-07-18","v":0.913},
   {"b":"gso","m":"catalog#2cd37409a483435a","p":"OpenHands","r":"h-c0902a8c","s":"unknown","v":0.3725},
-  {"b":"gso","m":"catalog#792c5a494af94e38","p":"OpenHands","r":"h-b1171b42","v":0.4412},
   {"b":"gso","m":"catalog#792c5a494af94e38","p":"OpenHands","r":"h-662999c5","s":"high","v":0.4412},
-  {"b":"gso","m":"catalog#82f48fe438d49194","p":"OpenHands","r":"h-0b03295f","v":0.3333},
   {"b":"gso","m":"catalog#82f48fe438d49194","p":"OpenHands","r":"h-a71fb03e","s":"high","v":0.412},
   {"b":"gso","m":"catalog#82f48fe438d49194","p":"OpenHands","r":"h-165fad7b","s":"unknown","v":0.3333},
   {"b":"gso","m":"catalog#86c0c8bf10aa4a0d","p":"OpenHands","r":"h-e2185ef0","s":"unknown","v":0.7843},
@@ -1638,6 +1648,7 @@
   {"b":"otis_mock_aime","m":"catalog#568e0eb3a95b5113","r":"h-f9ef6eed","v":0.977778},
   {"b":"otis_mock_aime","m":"catalog#568e0eb3a95b5113","r":"h-1d6d1b7f","s":"low","v":0.933333},
   {"b":"otis_mock_aime","m":"catalog#568e0eb3a95b5113","r":"h-2b762afc","s":"max","v":0.988889},
+  {"b":"otis_mock_aime","m":"catalog#5f7ed1f79f6beb7e","r":"h-56a7888f","s":"max","v":1.0},
   {"b":"otis_mock_aime","m":"catalog#792c5a494af94e38","r":"h-125c4ff3","s":"max","v":0.866667},
   {"b":"otis_mock_aime","m":"catalog#792c5a494af94e38","r":"h-946703e5","s":"xhigh","v":0.978},
   {"b":"otis_mock_aime","m":"catalog#82f48fe438d49194","r":"h-5bddb121","s":"max","v":0.911111},
@@ -1650,6 +1661,7 @@
   {"b":"otis_mock_aime","m":"catalog#cccbc1ce3042d216","r":"h-52f8600f","s":"none","v":0.844444},
   {"b":"otis_mock_aime","m":"catalog#cfe0652e9d685783","r":"h-fa234e59","s":"max","v":1.0},
   {"b":"otis_mock_aime","m":"catalog#d123610543e5f5ed","r":"h-82cc144a","s":"max","v":1.0},
+  {"b":"otis_mock_aime","m":"catalog#ea53bc4bc380a205","r":"h-0f546e9f","s":"max","v":1.0},
   {"b":"otis_mock_aime","m":"catalog#fec21a94f39632a4","r":"h-7e386a4d","s":"high","v":0.755556},
   {"b":"otis_mock_aime","m":"catalog#fec21a94f39632a4","r":"h-e4977551","s":"max","v":0.711111},
   {"b":"otis_mock_aime","m":"catalog#fec21a94f39632a4","r":"h-9b342d15","s":"medium","v":0.822222},
@@ -1683,6 +1695,7 @@
   {"b":"otis_mock_aime","m":"google/gemini-4-carbon","r":"gemini-4-carbon_high","s":"high","v":1.0},
   {"b":"otis_mock_aime","m":"google/gemini-4-hydrogen","r":"gemini-4-hydrogen_xhigh","s":"xhigh","v":1.0},
   {"b":"otis_mock_aime","m":"google/gemini-4-neon","r":"gemini-4-neon_xhigh","s":"xhigh","v":1.0},
+  {"b":"otis_mock_aime","m":"google/gemini-helium","r":"gemini-helium_xhigh","s":"xhigh","v":1.0},
   {"b":"otis_mock_aime","m":"google/gemma-2-27b-it","r":"gemma-2-27b-it","v":0.013889},
   {"b":"otis_mock_aime","m":"google/gemma-3-12b-it","r":"gemma-3-12b-it","v":0.166667},
   {"b":"otis_mock_aime","m":"google/gemma-3-27b-it","r":"gemma-3-27b-it","v":0.225},
@@ -1692,6 +1705,7 @@
   {"b":"otis_mock_aime","m":"meta-llama/llama-3.1-70b-instruct","r":"Llama-3.1-70B-Instruct","v":0.036111},
   {"b":"otis_mock_aime","m":"meta-llama/llama-3.1-8b-instruct","r":"Llama-3.1-8B-Instruct","v":0.016667},
   {"b":"otis_mock_aime","m":"meta-llama/llama-3.3-70b-instruct","r":"Llama-3.3-70B-Instruct","v":0.051389},
+  {"b":"otis_mock_aime","m":"meta/muse-ember-1.1","r":"muse-ember-1.1_max","s":"max","v":0.997222},
   {"b":"otis_mock_aime","m":"meta/muse-spark-1.3","r":"muse-spark-1.3_xhigh","s":"xhigh","v":0.991667},
   {"b":"otis_mock_aime","m":"microsoft/phi-4","r":"phi-4","v":0.1375},
   {"b":"otis_mock_aime","m":"minimax/minimax-m3","r":"MiniMax-M3","v":0.711111},
@@ -1758,7 +1772,6 @@
   {"b":"otis_mock_aime","m":"qwen/qwen4-max","r":"qwen4-max_xhigh","s":"xhigh","v":1.0},
   {"b":"otis_mock_aime","m":"thinkingmachines/inkling","r":"Inkling_xhigh","s":"xhigh","v":0.888889},
   {"b":"otis_mock_aime","m":"thinkingmachines/inkling-2-mini","r":"inkling-2-mini_xhigh","s":"xhigh","v":0.925},
-  {"b":"otis_mock_aime","m":"thinkingmachines/inkling-small","r":"inkling-small_xhigh","s":"xhigh","v":0.9},
   {"b":"otis_mock_aime","m":"x-ai/grok-4.3","r":"grok-4.3_high","s":"high","v":0.933333},
   {"b":"otis_mock_aime","m":"x-ai/grok-4.5","r":"grok-4.5_high","s":"high","v":0.977778},
   {"b":"otis_mock_aime","m":"x-ai/grok-4.6","r":"grok-4.6_high","s":"high","v":0.977778},
@@ -1792,6 +1805,7 @@
   {"b":"simpleqa_verified","m":"catalog#2cd37409a483435a","r":"h-c7ee08a7","s":"xhigh","v":0.329},
   {"b":"simpleqa_verified","m":"catalog#38feef90553993ef","r":"h-e79be84e","s":"max","v":0.94},
   {"b":"simpleqa_verified","m":"catalog#568e0eb3a95b5113","r":"h-2b762afc","s":"max","v":0.599},
+  {"b":"simpleqa_verified","m":"catalog#5f7ed1f79f6beb7e","r":"h-56a7888f","s":"max","v":0.724},
   {"b":"simpleqa_verified","m":"catalog#792c5a494af94e38","r":"h-946703e5","s":"xhigh","v":0.517},
   {"b":"simpleqa_verified","m":"catalog#82f48fe438d49194","r":"h-5bddb121","s":"max","v":0.47},
   {"b":"simpleqa_verified","m":"catalog#86c0c8bf10aa4a0d","r":"h-4a76d48b","s":"xhigh","v":0.707},
@@ -1799,6 +1813,7 @@
   {"b":"simpleqa_verified","m":"catalog#cccbc1ce3042d216","r":"h-222c59b2","s":"max","v":0.53},
   {"b":"simpleqa_verified","m":"catalog#cfe0652e9d685783","r":"h-fa234e59","s":"max","v":0.722},
   {"b":"simpleqa_verified","m":"catalog#d123610543e5f5ed","r":"h-82cc144a","s":"max","v":0.465},
+  {"b":"simpleqa_verified","m":"catalog#ea53bc4bc380a205","r":"h-0f546e9f","s":"max","v":0.891},
   {"b":"simpleqa_verified","m":"catalog#fec21a94f39632a4","r":"h-7e386a4d","s":"high","v":0.355},
   {"b":"simpleqa_verified","m":"catalog#fec21a94f39632a4","r":"h-e4977551","s":"max","v":0.328},
   {"b":"simpleqa_verified","m":"deepseek/deepseek-v4-flash-0731","r":"deepseek-v4-flash-0731_max","s":"max","v":0.336336},
@@ -1816,6 +1831,8 @@
   {"b":"simpleqa_verified","m":"google/gemini-4-carbon","r":"gemini-4-carbon_high","s":"high","v":0.777},
   {"b":"simpleqa_verified","m":"google/gemini-4-hydrogen","r":"gemini-4-hydrogen_xhigh","s":"xhigh","v":0.709},
   {"b":"simpleqa_verified","m":"google/gemini-4-neon","r":"gemini-4-neon_xhigh","s":"xhigh","v":0.752},
+  {"b":"simpleqa_verified","m":"google/gemini-helium","r":"gemini-helium_xhigh","s":"xhigh","v":0.727},
+  {"b":"simpleqa_verified","m":"meta/muse-ember-1.1","r":"muse-ember-1.1_max","s":"max","v":0.296},
   {"b":"simpleqa_verified","m":"meta/muse-spark-1.1","r":"muse-spark-1.1","v":0.577889},
   {"b":"simpleqa_verified","m":"meta/muse-spark-1.2","r":"muse-spark-1.2_xhigh","s":"xhigh","v":0.603015},
   {"b":"simpleqa_verified","m":"mistralai/mistral-large-4-0","r":"mistral-large-4-0_high","s":"high","v":0.2},
@@ -1846,7 +1863,6 @@
   {"b":"simpleqa_verified","m":"qwen/qwen4-max","r":"qwen4-max_xhigh","s":"xhigh","v":0.541},
   {"b":"simpleqa_verified","m":"thinkingmachines/inkling","r":"Inkling_xhigh","s":"xhigh","v":0.403},
   {"b":"simpleqa_verified","m":"thinkingmachines/inkling-2-mini","r":"inkling-2-mini_xhigh","s":"xhigh","v":0.086},
-  {"b":"simpleqa_verified","m":"thinkingmachines/inkling-small","r":"inkling-small_xhigh","s":"xhigh","v":0.191},
   {"b":"simpleqa_verified","m":"x-ai/grok-4.3","r":"grok-4.3_high","s":"high","v":0.332},
   {"b":"simpleqa_verified","m":"x-ai/grok-4.5","r":"grok-4.5_high","s":"high","v":0.483},
   {"b":"simpleqa_verified","m":"x-ai/grok-4.6","r":"grok-4.6_high","s":"high","v":0.493},
@@ -1880,7 +1896,6 @@
   {"b":"tau_bench_text","m":"qwen/qwen3.5-397b-a17b","p":"tau2 1.0.1; user simulator gpt-5.2","r":"qwen3.5-397b-a17b-think_sierra_2026-03-02","s":"enabled","v":0.879133},
   {"b":"tau_bench_text","m":"z-ai/glm-5","p":"tau2 1.0.1; user simulator gpt-5.2","r":"glm-5-think_sierra_2026-03-02","s":"enabled","v":0.810067},
   {"b":"terminal_bench","m":"catalog#792c5a494af94e38","p":"WOZCODE","r":"h-de214425","s":"unknown","v":0.802247},
-  {"b":"terminal_bench","m":"catalog#82f48fe438d49194","p":"Droid","r":"h-0b03295f","v":0.699},
   {"b":"terminal_bench","m":"catalog#82f48fe438d49194","p":"Capy","r":"h-165fad7b","s":"unknown","v":0.752809},
   {"b":"terminal_bench","m":"catalog#82f48fe438d49194","p":"Crux","r":"h-165fad7b","s":"unknown","v":0.668727},
   {"b":"terminal_bench","m":"catalog#82f48fe438d49194","p":"Droid","r":"h-165fad7b","s":"unknown","v":0.698876},
@@ -1892,13 +1907,10 @@
   {"b":"terminal_bench","m":"catalog#82f48fe438d49194","p":"Terminus-KIRA","r":"h-165fad7b","s":"unknown","v":0.747191},
   {"b":"terminal_bench","m":"catalog#82f48fe438d49194","p":"TongAgents","r":"h-165fad7b","s":"unknown","v":0.719101},
   {"b":"terminal_bench","m":"catalog#82f48fe438d49194","p":"h-246ef8c1","r":"h-165fad7b","s":"unknown","v":0.579775},
-  {"b":"terminal_bench","m":"catalog#fec21a94f39632a4","p":"Simplai Agent","r":"h-7d811269","v":0.534},
   {"b":"terminal_bench","m":"catalog#fec21a94f39632a4","p":"Simplai Agent","r":"h-3360c0c3","s":"unknown","v":0.53427},
   {"b":"terminal_bench","m":"google/gemini-3-flash-preview","p":"Gemini CLI","r":"gemini-3-flash-preview","v":0.474157},
-  {"b":"terminal_bench","m":"google/gemini-3-flash-preview","p":"Gemini CLI","r":"gemini-3-flash-preview","v":0.51},
   {"b":"terminal_bench","m":"google/gemini-3-flash-preview","p":"Junie CLI","r":"gemini-3-flash-preview","v":0.642697},
   {"b":"terminal_bench","m":"google/gemini-3-flash-preview","p":"Terminus 2","r":"gemini-3-flash-preview","v":0.516854},
-  {"b":"terminal_bench","m":"google/gemini-3.1-pro-preview","p":"Forge Code","r":"gemini-3.1-pro-preview","v":0.784},
   {"b":"terminal_bench","m":"google/gemini-3.1-pro-preview","p":"ForgeCode","r":"gemini-3.1-pro-preview","v":0.784},
   {"b":"terminal_bench","m":"google/gemini-3.1-pro-preview","p":"Gemini CLI","r":"gemini-3.1-pro-preview","v":0.614232},
   {"b":"terminal_bench","m":"google/gemini-3.1-pro-preview","p":"Terminus-KIRA","r":"gemini-3.1-pro-preview","v":0.748315},
@@ -1908,13 +1920,10 @@
   {"b":"terminal_bench","m":"minimax/minimax-m2.7","p":"Harness Agent","r":"MiniMax-M2.7","v":0.429213},
   {"b":"terminal_bench","m":"minimax/minimax-m2.7","p":"IndusAGI Coding Agent","r":"MiniMax-M2.7","v":0.450562},
   {"b":"terminal_bench","m":"moonshotai/kimi-k2.5","p":"Terminus 2","r":"kimi-k2.5","v":0.432022},
-  {"b":"terminal_bench","m":"openai/gpt-5.1-codex","p":"Codex CLI","r":"gpt-5.1-codex","v":0.578},
   {"b":"terminal_bench","m":"openai/gpt-5.1-codex","p":"Crux","r":"gpt-5.1-codex","v":0.577528},
   {"b":"terminal_bench","m":"openai/gpt-5.1-codex","p":"Letta Code","r":"gpt-5.1-codex","v":0.534831},
   {"b":"terminal_bench","m":"openai/gpt-5.1-codex","p":"Terminus 2","r":"gpt-5.1-codex","v":0.368539},
-  {"b":"terminal_bench","m":"openai/gpt-5.1-codex","p":"Terminus 2","r":"gpt-5.1-codex","v":0.369},
   {"b":"terminal_bench","m":"openai/gpt-5.1-codex-max","p":"Codex CLI","r":"gpt-5.1-codex-max","v":0.604494},
-  {"b":"terminal_bench","m":"openai/gpt-5.1-codex-mini","p":"Codex CLI","r":"gpt-5.1-codex-mini","v":0.431},
   {"b":"terminal_bench","m":"openai/gpt-5.1-codex-mini","p":"Crux","r":"gpt-5.1-codex-mini","v":0.431461},
   {"b":"terminal_bench","m":"openai/gpt-5.1-codex-mini","p":"hookele","r":"gpt-5.1-codex-mini","v":0.61573},
   {"b":"terminal_bench","m":"openai/gpt-5.2-codex","p":"Deep Agents","r":"gpt-5.2-codex","v":0.665169},
@@ -1933,17 +1942,12 @@
   {"b":"terminal_bench","m":"openai/gpt-5.5","p":"Codex CLI","r":"gpt-5.5_unknown","s":"unknown","v":0.822472},
   {"b":"terminal_bench","m":"openai/gpt-5.5","p":"NexAU-AHE","r":"gpt-5.5_unknown","s":"unknown","v":0.847191},
   {"b":"terminal_bench","m":"openai/gpt-5.5","p":"clnkr","r":"gpt-5.5_unknown","s":"unknown","v":0.660674},
-  {"b":"terminal_bench","m":"openai/gpt-oss-120b","p":"Mini-SWE-Agent","r":"gpt-oss-120b","v":0.142},
-  {"b":"terminal_bench","m":"openai/gpt-oss-120b","p":"Terminus 2","r":"gpt-oss-120b","v":0.187},
   {"b":"terminal_bench","m":"openai/gpt-oss-120b","p":"Mini-SWE-Agent","r":"gpt-oss-120b_unknown","s":"unknown","v":0.141573},
   {"b":"terminal_bench","m":"openai/gpt-oss-120b","p":"Terminus 2","r":"gpt-oss-120b_unknown","s":"unknown","v":0.186891},
-  {"b":"terminal_bench","m":"openai/gpt-oss-20b","p":"Mini-SWE-Agent","r":"gpt-oss-20b","v":0.034},
-  {"b":"terminal_bench","m":"openai/gpt-oss-20b","p":"Terminus 2","r":"gpt-oss-20b","v":0.031},
   {"b":"terminal_bench","m":"openai/gpt-oss-20b","p":"Mini-SWE-Agent","r":"gpt-oss-20b_unknown","s":"unknown","v":0.033708},
   {"b":"terminal_bench","m":"openai/gpt-oss-20b","p":"Terminus 2","r":"gpt-oss-20b_unknown","s":"unknown","v":0.030712},
   {"b":"terminal_bench","m":"qwen/qwen3.5-9b","p":"little-coder","r":"qwen3.5-9B","v":0.092135},
   {"b":"terminal_bench","m":"qwen/qwen3.6-35b-a3b","p":"little-coder","r":"qwen3.6-35b-a3b","v":0.246255},
-  {"b":"terminal_bench","m":"z-ai/glm-4.6","p":"Terminus 2","r":"glm-4.6","v":0.245},
   {"b":"terminal_bench","m":"z-ai/glm-4.6","p":"Terminus 2","r":"glm-4.6","v":0.245318},
   {"b":"terminal_bench","m":"z-ai/glm-4.7","p":"Crux","r":"glm-4.7","v":0.332584},
   {"b":"terminal_bench","m":"z-ai/glm-4.7","p":"Terminus 2","r":"glm-4.7","v":0.333895},
@@ -1965,7 +1969,6 @@
   {"b":"vectara_consistency","m":"deepseek/deepseek-v4.1-flash","r":"deepseek-ai/DeepSeek-V4.1-Flash","v":0.958},
   {"b":"vectara_consistency","m":"google/gemini-2.5-flash-lite","r":"google/gemini-2.5-flash-lite","v":0.967},
   {"b":"vectara_consistency","m":"google/gemini-3-flash-preview","r":"google/gemini-3-flash-preview","v":0.865},
-  {"b":"vectara_consistency","m":"google/gemini-3.1-flash-lite-preview","r":"google/gemini-3.1-flash-lite-preview","v":0.918},
   {"b":"vectara_consistency","m":"google/gemini-3.1-pro-preview","r":"google/gemini-3.1-pro-preview","v":0.896},
   {"b":"vectara_consistency","m":"google/gemini-4-argon","r":"google/gemini-4-argon","v":0.879},
   {"b":"vectara_consistency","m":"google/gemma-3-12b-it","r":"google/gemma-3-12b-it","v":0.956},
@@ -1980,7 +1983,6 @@
   {"b":"vectara_consistency","m":"mistralai/mistral-small-2603","r":"mistralai/mistral-small-2603","v":0.905},
   {"b":"vectara_consistency","m":"moonshotai/kimi-k2.5","r":"moonshotai/Kimi-K2.5","v":0.858},
   {"b":"vectara_consistency","m":"moonshotai/kimi-k2.6","r":"moonshotai/kimi-k2.6","v":0.892},
-  {"b":"vectara_consistency","m":"nvidia/nemotron-3-nano-30b-a3b","r":"nvidia/Nemotron-3-Nano-30B-A3B","v":0.904},
   {"b":"vectara_consistency","m":"openai/gpt-4o-2024-08-06","r":"openai/gpt-4o-2024-08-06","v":0.904},
   {"b":"vectara_consistency","m":"openai/gpt-5.5","r":"openai/gpt-5.5","v":0.907},
   {"b":"vectara_consistency","m":"openai/gpt-5.6-sol","r":"openai/gpt-5.6-sol","v":0.876},
